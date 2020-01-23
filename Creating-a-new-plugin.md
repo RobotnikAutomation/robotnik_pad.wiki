@@ -1,6 +1,6 @@
 The `robotnik_pad_node` loads plugins that specify the desired behaviour. In order to do that, the plugins must follow the *generic_pad_plugin.h* interface. 
 
-Let's say we want to create a Movement plugin, so we would create a new file inside `robotnik_pad_plugins` package called example movement: 
+Let's say we want to create a Movement plugin, so we would create a new file inside `robotnik_pad_plugins` package called example_movement: 
 ```
 robotnik_pad_plugins
 │   CMakeLists.txt
