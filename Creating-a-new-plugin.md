@@ -15,7 +15,7 @@ robotnik_pad_plugins
     │   generic_pad_plugins.cpp
 ```
 
-Then, in the header file `example_movement` that we've just created we have to inherit from the interface:
+Then, in the header file `example_movement.h` that we've just created we have to inherit from the interface:
 ```c++
 namespace pad_plugins
 {
@@ -27,7 +27,7 @@ public:
 };
 } // namespace
 ```
-The next step is to add our desired behaviour in the *cpp* file. 
+The next step is to add our desired behaviour in the `example_movement.cpp` file. 
 
 We have almost finished, but first we have to add our new *cpp* file to the `CMakeLists` in order to be compiled. Moreover, we need to register our class as a plugin, so in order to do that we should open *generic_pad_plugin.cpp* file and add our class: 
 ```c++
